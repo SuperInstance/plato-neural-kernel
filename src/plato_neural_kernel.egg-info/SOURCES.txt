@@ -1,3 +1,5 @@
+LICENSE
+README.md
 pyproject.toml
 src/plato_neural_kernel/__init__.py
 src/plato_neural_kernel/kernel.py
