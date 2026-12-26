@@ -5,3 +5,5 @@ Summary: Execution trace to training pair converter for neural Plato
 License: MIT
 Project-URL: Repository, https://github.com/SuperInstance/plato-neural-kernel
 Requires-Python: >=3.8
+License-File: LICENSE
+Dynamic: license-file
